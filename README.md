@@ -64,4 +64,4 @@ npm run tauri build
 
 ## License
 
-No license has been specified yet. Add a `LICENSE` file to define the terms of use.
+Released under the [MIT License](./LICENSE).
